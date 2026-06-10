@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace/schema.json",
+  "name": "image-practices-skills",
+  "owner": {
+    "name": "gpeto"
+  },
+  "metadata": {
+    "description": "Unofficial skills for image generation - prompting guidelines",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    "skills/flux",
+    "skills/ideogram4",
+    "skills/qwen-edit",
+    "skills/z-image"
+  ]
+}
