@@ -1,5 +1,5 @@
 {
   "name": "qwen-edit",
   "version": "0.1.0",
-  "description": "Prompting best practices for Qwen Edit image editing"
+  "description": "Comprehensive guide for Qwen Image Edit models (2509 & 2511). Covers all 9 editing features, prompt patterns, controlled editing, and model-specific best practices for precise image editing."
 }
