@@ -47,14 +47,38 @@ Default to **General Edit** when unsure — it covers the broadest range of task
 [What to change] + [Specific details] + [What to preserve]
 ```
 
-### Critical Rules
+### Model-Specific Rules
 
-1. **Use natural language** — Write descriptive prose, not keyword lists
-2. **Be specific** — Mention exact colors, materials, positioning, and styles
-3. **State what to preserve** — Always specify what should stay unchanged to avoid unwanted drift
-4. **One major change at a time** — Chain small edits instead of overloading a single prompt
-5. **Front-load importance** — Put the most critical changes first in your prompt
-6. **Match existing style** — Reference the source image's style, lighting, and perspective
+1. **Use natural language** — Write descriptive prose, not keyword lists. Qwen Edit understands full sentences and narrative descriptions.
+2. **Be specific** — Mention exact colors, materials, positioning, and styles. Vague prompts produce random-looking changes.
+3. **Always state what to preserve** — Without explicit preservation cues, Qwen Edit may drift on unintended elements.
+4. **One major change at a time** — Each edit step compounds errors. Chain 2-3 smaller edits for complex transformations.
+5. **Front-load importance** — Elements that appear earlier in the prompt receive more attention from the model.
+6. **Positive descriptions > negative constraints** — Say "fill with wooden texture" not "no distortion". Use negatives only as short additions for delicate edits.
+7. **Match existing style** — Reference the source image's style, lighting, and perspective to avoid pasted-in results.
+
+### Prompt Length Guidelines
+
+| Edit Type | Word Count |
+|---|---|
+| Simple (color swap, object removal) | 10-20 words |
+| Moderate (clothing change, text edit) | 20-40 words |
+| Complex (style transfer, scene changes) | 30-60 words |
+| Too long (70+ words) | Break into steps |
+
+### Feature + Prompt Alignment
+
+| Task | Best Feature | Prompt Focus |
+| --- | --- | --- |
+| Change one object's color | General Edit | Be specific about the new color and material |
+| Remove a person | Remove Element | Describe what to fill the gap with |
+| New background | Add Background | Specify the new scene + what to preserve |
+| Product in scene | Integrate Product | Mention perspective, lighting match, shadows |
+| Design on shirt | Shirt Design | Describe the design + how it should wrap |
+| Face to full body | Face to Full Portrait | Describe the complete scene including clothing |
+| Multiple people together | Group Photo | Specify arrangement and background |
+| Next story frame | Next Scene | Describe the narrative progression |
+| Fix harsh shadows | Remove Lighting | Specify the desired lighting mood |
 
 ## Related
 
